@@ -1,1 +1,1 @@
-Welcome to the Plywood docs. This is a work in progress.
+Plywood docs will live in markdown. Link coming soon.
